@@ -5,26 +5,26 @@ const NAV_LINKS = ["About", "Projects", "Skills", "Contact"];
 const PROJECTS = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    desc: "A fully responsive, conversion-focused landing page for a productivity SaaS product. Built with React and Tailwind CSS.",
-    tags: ["React", "Tailwind CSS", "Responsive"],
-    link: "#",
+    title: "Zenta — Fintech SaaS Landing Page",
+    desc: "A conversion-focused landing page for a digital payments product, featuring a live interactive currency converter, auto-scrolling FX ticker, pricing section, and scroll-triggered animations.",
+    tags: ["React", "Tailwind CSS", "CSS Animations"],
+    link: "https://zenta-pi.vercel.app",
     num: "01",
   },
   {
     id: 2,
-    title: "Job Board App",
-    desc: "A functional job listing web app with live API data, search, filters, and a saved jobs feature.",
-    tags: ["React", "REST API", "State Management"],
-    link: "#",
+    title: "Flo — Personal Finance Tracker",
+    desc: "A full-featured finance app with a two-tone dashboard, income/expense tracking, a hand-built SVG donut chart, category breakdown, and full CRUD — all state managed with React hooks.",
+    tags: ["React", "State Management", "SVG Charts"],
+    link: "https://flo-ten-rouge.vercel.app",
     num: "02",
   },
   {
     id: 3,
     title: "Portfolio Website",
-    desc: "This very portfolio — designed and built from scratch to showcase clean UI thinking and frontend craft.",
+    desc: "This very portfolio — designed and built from scratch with React and Tailwind CSS, featuring scroll-triggered animations, a mobile-responsive layout, and a clean editorial aesthetic.",
     tags: ["React", "Tailwind CSS", "Animation"],
-    link: "#",
+    link: "https://nancy-portfolio-zeta.vercel.app",
     num: "03",
   },
 ];
@@ -383,12 +383,12 @@ export default function Portfolio() {
             </p>
             <p className={`fade-up d4 ${aboutInView ? "visible" : ""}`}
               style={{ fontSize: 15, lineHeight: 1.85, color: "#4a4840", marginBottom: 36, fontWeight: 300 }}>
-              My focus is on React and Tailwind CSS, and I care deeply about writing clean, maintainable code that stands up to real-world use. Currently seeking a frontend development roles where I can grow, contribute, and build great things.
+              My focus is on React and Tailwind CSS, and I care deeply about writing clean, maintainable code that stands up to real-world use. Currently seeking a frontend internship where I can grow, contribute, and build great things.
             </p>
             <div className={`fade-up d5 ${aboutInView ? "visible" : ""}`} style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
-              <a href="https://github.com" target="_blank" rel="noreferrer" className="btn-outline" style={{ fontSize: 12, padding: "10px 22px" }}>GitHub ↗</a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="btn-outline" style={{ fontSize: 12, padding: "10px 22px" }}>LinkedIn ↗</a>
-              <a href="#" className="btn-outline" style={{ fontSize: 12, padding: "10px 22px" }}>Resume ↓</a>
+              <a href="https://github.com/CII03" target="_blank" rel="noreferrer" className="btn-outline" style={{ fontSize: 12, padding: "10px 22px" }}>GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/nancy-ayoola-1179b4250" target="_blank" rel="noreferrer" className="btn-outline" style={{ fontSize: 12, padding: "10px 22px" }}>LinkedIn ↗</a>
+              <a href="https://drive.google.com/file/d/1ny9ELEtTzX0YFbJJRZ9VeemcsHsHOfAR/view?usp=sharing" className="btn-outline" style={{ fontSize: 12, padding: "10px 22px" }}>Resume ↗</a>
             </div>
           </div>
         </div>
@@ -521,14 +521,14 @@ export default function Portfolio() {
             </h2>
             <p className={`fade-up d3 ${contactInView ? "visible" : ""}`}
               style={{ fontSize: 15, lineHeight: 1.85, color: "#4a4840", fontWeight: 300, marginBottom: 36 }}>
-              I'm actively looking for frontend internship opportunities — remote or hybrid in Lagos. If you have a role, a project, or just want to talk, I'd love to hear from you.
+              I'm actively looking for frontend developer roles. If you have a role, a project, or just want to talk, I'd love to hear from you.
             </p>
             <div className={`fade-up d4 ${contactInView ? "visible" : ""}`}>
-              <a href="mailto:nancy@example.com" className="underline-link"
+              <a href="mailto:nancyayoola25@outlook.com" className="underline-link"
                 style={{ fontSize: 15, fontWeight: 500, display: "block", marginBottom: 8 }}>
-                nancy@example.com
+                nancyayoola25@outlook.com
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="underline-link"
+              <a href="https://www.linkedin.com/in/nancy-ayoola-1179b4250" target="_blank" rel="noreferrer" className="underline-link"
                 style={{ fontSize: 15, fontWeight: 500, display: "block", color: "#4a4840" }}>
                 LinkedIn ↗
               </a>
@@ -541,7 +541,7 @@ export default function Portfolio() {
                 <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: 28, fontWeight: 600, marginBottom: 12 }}>
                   Message <span style={{ fontStyle: "italic", fontWeight: 400 }}>received.</span>
                 </p>
-                <p style={{ fontSize: 14, color: "#4a4840", fontWeight: 300 }}>Thank you for reaching out — I'll get back to you shortly.</p>
+                <p style={{ fontSize: 14, color: "#4a4840", fontWeight: 300 }}>Thank you for reaching out, I'll get back to you shortly.</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: 32 }}>
